@@ -8,7 +8,7 @@
  *
  * Return: The exact square root, or -1 if none is in the interval.
  */
- int find_sqrt(int n, int low, int high)
+int find_sqrt(int n, int low, int high)
 {
 	int mid;
 	int quotient;
